@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SmartHome Kiosk",
+        "description": "Turn on Settings > Home Assistant > Remote control on the tablet, then enter the IP shown in the command address and the password.",
+        "data": {
+          "host": "IP address",
+          "port": "Port",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Password changed",
+        "description": "Enter the tablet's remote control password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect. Check the IP, the port and that the app is open.",
+      "invalid_auth": "Wrong password."
+    },
+    "abort": {
+      "already_configured": "This tablet is already set up.",
+      "reauth_successful": "Password updated."
+    }
+  },
+  "entity": {
+    "switch": {
+      "screen": {
+        "name": "Screen"
+      },
+      "screensaver": {
+        "name": "Screensaver"
+      }
+    },
+    "number": {
+      "brightness": {
+        "name": "Brightness"
+      }
+    },
+    "sensor": {
+      "battery": {
+        "name": "Battery"
+      },
+      "ip": {
+        "name": "IP address"
+      }
+    },
+    "binary_sensor": {
+      "charging": {
+        "name": "Charging"
+      },
+      "motion": {
+        "name": "Motion"
+      }
+    },
+    "button": {
+      "reload": {
+        "name": "Reload page"
+      }
+    },
+    "text": {
+      "url": {
+        "name": "Page URL"
+      }
+    }
+  }
+}

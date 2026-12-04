@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SmartHome Kiosk",
+        "description": "Tablette Ayarlar > Home Assistant > Uzaktan kontrol açık olmalı. Komut adresinde görünen IP'yi ve şifreyi girin.",
+        "data": {
+          "host": "IP adresi",
+          "port": "Port",
+          "password": "Şifre"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Şifre değişti",
+        "description": "Tabletteki uzaktan kontrol şifresini girin.",
+        "data": {
+          "password": "Şifre"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Tablete bağlanılamadı. IP'yi, portu ve uygulamanın açık olduğunu kontrol edin.",
+      "invalid_auth": "Şifre yanlış."
+    },
+    "abort": {
+      "already_configured": "Bu tablet zaten ekli.",
+      "reauth_successful": "Şifre güncellendi."
+    }
+  },
+  "entity": {
+    "switch": {
+      "screen": {
+        "name": "Ekran"
+      },
+      "screensaver": {
+        "name": "Ekran koruyucu"
+      }
+    },
+    "number": {
+      "brightness": {
+        "name": "Parlaklık"
+      }
+    },
+    "sensor": {
+      "battery": {
+        "name": "Pil"
+      },
+      "ip": {
+        "name": "IP adresi"
+      }
+    },
+    "binary_sensor": {
+      "charging": {
+        "name": "Şarj"
+      },
+      "motion": {
+        "name": "Hareket"
+      }
+    },
+    "button": {
+      "reload": {
+        "name": "Sayfayı yenile"
+      }
+    },
+    "text": {
+      "url": {
+        "name": "Sayfa adresi"
+      }
+    }
+  }
+}
